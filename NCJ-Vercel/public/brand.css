@@ -1,0 +1,99 @@
+/* NCJ brand typography and finish — Mona Sans + Gloock (after landonorris.com: Mona Sans + Brier)
+   Loaded last so it refines the V7 design without rewriting it. */
+:root{--ncj-sans:"Mona Sans","Helvetica Neue",Arial,sans-serif;--ncj-serif:"Gloock",Georgia,serif;--gold:#d4b04c;--gold-flat:#d4b04c}
+body,button,input,select,textarea{font-family:var(--ncj-sans)}
+body{font-weight:400;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
+
+/* Headlines: heavy Mona Sans capitals, tight like Lando's */
+h1,h2,h3,.hub h2,.hub h3,.hub-mt,.ncj-mbox h3{font-family:var(--ncj-sans)!important;font-weight:800!important;letter-spacing:-.035em!important;line-height:.88!important;font-stretch:100%}
+h3{letter-spacing:-.02em!important;line-height:.95!important}
+/* Accent words: flat gold serif, no metallic gradient */
+h1 em,h2 em,h3 em,h1 span,h1 strong,h2 strong,.film-word strong,.pitch-label em,#public em,.pp-name em,.cta h2 span{
+ font-family:var(--ncj-serif)!important;font-weight:400!important;font-style:normal!important;letter-spacing:-.01em!important;
+ background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;
+ -webkit-text-fill-color:currentColor!important;color:var(--gold-flat)!important;text-shadow:none!important}
+.hero-word h1{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:currentColor!important;color:var(--gold-flat)!important;text-shadow:none!important}
+.hero-word .word-top{font-family:var(--ncj-sans)!important;font-weight:800;letter-spacing:-.02em!important}
+
+/* Labels: small bold caps, normal spacing, no decorative dash */
+.eyebrow{letter-spacing:.01em!important;font-weight:700!important;font-size:13px!important;text-transform:uppercase}
+.eyebrow::before,.eyebrow:before{display:none!important;content:none!important}
+.step,.ncj-evt,figcaption,.footer-nav small,.footer-title span,.hub-k,.pp-kicker,.pb-kicker{letter-spacing:.02em!important}
+.hub-k{font-weight:700}
+
+/* Remove machine-made ornaments: corner captions, divider captions, index numbers */
+.hero-caption,.film-head>span:first-child,.film-foot,.event-overline,.chapter-head,.jersey-index,.camp-art-body>span:first-child{display:none!important}
+.hero-scroll span{letter-spacing:0!important}
+
+/* Flat colour instead of metallic gradients */
+.btn,a.btn,button.btn,.tabs button.active,#teamtabs button.active,button.active{background-image:none!important;background-color:var(--gold-flat)!important;color:#111!important;text-shadow:none!important;box-shadow:none!important;letter-spacing:.01em!important;font-weight:700!important}
+.btn:hover,a.btn:hover{background-color:#fff!important;color:#111!important}
+.outline,.btn.outline{background-color:transparent!important}
+.venue-section{background:var(--gold-flat)!important}
+.kit-copy,.camp-art-overlay,.jersey-stage{background-image:none!important}
+.jersey-stage{background-color:#151513!important}
+footer .footer-panel,.v5-footer{background-image:none!important}
+.v5-footer{background:#0d0d0c!important}
+
+/* Links: no underline bars */
+.gallery-intro a::after,.gallery-intro a:after{display:none!important}
+
+/* Club Hub / Parent portal / pitch board use the same type */
+.hub,.pp,.pb,.ncj-mbox,.pb-toast,.toast{font-family:var(--ncj-sans)!important}
+.hub-kpi b,.kpi b,.pp-stats b,.pp-sgrid b,.hub-mins,.ev-date b,.six b,.total b,.pp-num,.hub-score,.pp-res em,.cal-h b,.pb-title,.pb-nhead strong,.pp-brand span,.hub-brand b,.pp-cert b,.pp-plan b,.ncj-fp{font-family:var(--ncj-sans)!important;font-weight:800!important;letter-spacing:-.03em!important}
+.nav-book,header .nav-book{background-image:none!important;background-color:var(--gold-flat)!important;color:#111!important;box-shadow:none!important}
+.brand{letter-spacing:-.01em!important}
+.links a{letter-spacing:.01em!important}
+
+.hero-word h1{font-size:min(13.6vw,205px)!important}
+.hero-word .word-top{font-size:min(4.6vw,68px)!important}
+.gallery-intro h2{font-size:clamp(46px,6.1vw,88px)!important}
+.camp-art-body strong{font-size:clamp(34px,3.7vw,54px)!important;letter-spacing:-.03em!important}
+.calendar-campaign strong{letter-spacing:-.03em!important}
+.v3-header .links a,.footer-nav a{letter-spacing:-.02em!important}
+
+/* ---- Headlines never clip: one line, fitted by motion.js ---- */
+.hero-word h1,.hero-word .word-top{white-space:nowrap!important;max-width:none!important}
+.v3-hero h1{transform:none!important}
+.hero-word{right:auto;max-width:calc(100vw - 9%)}
+
+/* ---- Mission: Lando-style scroll reveal ---- */
+.mission{position:relative;height:260vh;background:#11110f;color:#f3f1ea}
+.mission-sticky{position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;overflow:hidden}
+.mission-inner{width:100%}
+.mission-kicker{font-size:13px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:var(--gold-flat);margin:0 0 28px}
+.mission-text{font-family:var(--ncj-sans);font-weight:700;font-size:clamp(34px,4.9vw,82px);line-height:1.02;letter-spacing:-.035em;margin:0;max-width:17em;text-wrap:balance}
+.mission-text .mw{opacity:.16;transition:opacity .25s linear;will-change:opacity}
+.mission-sign{margin:clamp(26px,4vw,56px) 0 0;font-family:var(--ncj-sans);font-weight:800;font-size:clamp(30px,4.2vw,68px);letter-spacing:-.035em;line-height:1;opacity:0;will-change:opacity,transform}
+.mission-sign em{font-size:1.35em}
+.mission-bar{position:absolute;left:clamp(22px,5.1vw,84px);right:clamp(22px,5.1vw,84px);bottom:clamp(24px,5vh,48px);height:2px;background:#ffffff1f;overflow:hidden}
+.mission-bar i{display:block;height:100%;background:var(--gold-flat);transform:scaleX(0);transform-origin:left}
+@media(prefers-reduced-motion:reduce){.mission{height:auto}.mission-sticky{position:relative;height:auto;padding:110px 0}.mission-text .mw{opacity:1!important}.mission-sign{opacity:1!important;transform:none!important}.mission-bar{display:none}}
+
+/* ---- Event posters: show the whole poster, never crop ---- */
+.ncj-fimg,.ncj-evi{position:relative;overflow:hidden;isolation:isolate;background-size:0 0!important;background-color:#0d0d0c!important}
+.ncj-fimg::before,.ncj-evi::before,.ncj-fimg::after,.ncj-evi::after{content:"";position:absolute;background-image:inherit;background-repeat:no-repeat;background-position:center;pointer-events:none}
+.ncj-fimg::before,.ncj-evi::before{inset:-30px;background-size:cover;filter:blur(26px) brightness(.45) saturate(1.1);z-index:-2}
+.ncj-fimg::after,.ncj-evi::after{inset:14px;background-size:contain;z-index:-1}
+.ncj-fimg{min-height:520px}
+.ncj-evi{aspect-ratio:4/3}
+
+/* ---- Mobile (kept last so it wins) ---- */
+@media(max-width:760px){
+ .ncj-fimg{min-height:0;aspect-ratio:4/5;max-height:78svh}
+ .ncj-fimg::after,.ncj-evi::after{inset:8px}
+ .ncj-evi{aspect-ratio:1/1}
+}
+@media(max-width:700px){
+ .hero-word h1{font-size:14.5vw!important}
+ #public h2,footer h2,.event-promo-copy h2{font-size:clamp(36px,11.2vw,60px)!important}
+ .film-word{font-size:clamp(48px,15vw,80px)!important}
+ .film-word strong{font-size:1em!important}
+ .pitch-label{font-size:clamp(48px,14vw,80px)!important}
+ .kit-copy>div{font-size:clamp(48px,13vw,80px)!important}
+ .mission{height:230vh}
+ .mission-text{font-size:clamp(28px,8.4vw,44px);line-height:1.06;letter-spacing:-.03em}
+ .mission-sign{font-size:clamp(26px,7.4vw,40px)}
+ .mission-kicker{margin-bottom:18px;font-size:12px}
+ img,video{max-width:100%}
+}
