@@ -1,0 +1,1 @@
+{"name":"newcastle-city-juniors-v7","version":"7.0.0","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","start":"node scripts/preview.mjs","dev":"node scripts/preview.mjs"},"engines":{"node":"22.x"}}
